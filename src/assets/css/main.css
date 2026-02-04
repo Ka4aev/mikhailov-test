@@ -1,0 +1,19 @@
+:root{
+  --white: #fff;
+  --gray-200: #ebebeb;
+  --gray-300: #d4d4d4;
+  --gray-500: #c3c3c3;
+}
+
+.item-list {
+  flex: 1;
+  background: var(--gray-200);
+  border-radius: 5px;
+  padding: 10px;
+  min-height: 300px;
+}
+.item-list__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
